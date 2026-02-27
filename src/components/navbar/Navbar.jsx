@@ -7,7 +7,10 @@ const Navbar = ({ isAdmin, isLoggedIn, onLogout }) => {
   return (
     <nav className="navbar">
       <div className="navbar-logo">
-        <Link to="/home">MyApp</Link>
+        <div className="navbar-logo">
+  <img src="logo.png" alt="logo" className="logo-img" />
+  <h2 className="logo-text">Upnova</h2>
+</div>
       </div>
 
       <ul className="navbar-links">
